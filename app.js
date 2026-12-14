@@ -1,17 +1,18 @@
 const projects = {
   "homelab": {
     "category": "01 / MAY 2026",
-    "title": "Home Security Lab – Proxmox Homelab and Media Server",
+    "title": "Home Security Lab – Proxmox Virtualization",
     "intro": "",
     "details": [
       "Deployed and configured a Proxmox VE hypervisor on dedicated hardware, managing virtual machines and containers to simulate enterprise-grade infrastructure and support cybersecurity experimentation.",
       "Installed Tailscale VPN on the Proxmox host to enable secure remote access to the management interface from any location without requiring physical presence.",
-      "Spun up a Jellyfin media server as a self-hosted streaming solution, accessible remotely via Tailscale and locally via Samba file shares."
+      "Configured Samba for local file sharing and used the lab to troubleshoot networking and self-hosted workloads."
     ],
     "tags": [
       "Proxmox",
       "Tailscale",
-      "Jellyfin",
+      "KVM",
+      "LXC",
       "Samba"
     ]
   },
